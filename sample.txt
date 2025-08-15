@@ -1,0 +1,5 @@
+This is a sample file for the File Handling assignment.
+
+It contains several lines, some with   extra spaces and blank lines.
+
+Use this file to test the read & write challenge.
